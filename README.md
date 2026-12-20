@@ -1,8 +1,8 @@
-# Income and Expense
+﻿# Income and Expense
 
-[Presentation](docs/slides.md) · [20-minute walkthrough](docs/walkthrough.mp4) · [Terminal recording](docs/live.mp4)
+[Presentation](docs/Python_Presentation.pptx) · [20-minute walkthrough](docs/walkthrough.mp4) · [Terminal recording](docs/live.mp4)
 
-This Python project turns short notes, receipts and payment messages into a report in Kyrgyz som. It keeps uncertain records visible and leaves them out of the balance. The walkthrough uses synthetic English narration and recorded program output. The short demo replays the actual terminal session at its original pace.
+This Python project turns short notes, receipts and payment messages into a report in Kyrgyz som. It keeps uncertain records visible and leaves them out of the balance. The walkthrough uses AI-generated Russian narration and recorded program output. The short demo replays the actual terminal session at its original pace.
 
 ## Quick start
 
@@ -55,3 +55,4 @@ Cases 01–05 check the supplied example, word order and missing fields. Cases 0
 ## Limits and improvements
 
 Free text works best with one amount per message. Use templates for dates, room numbers or IDs. A single separator followed by three digits means thousands. The parser recognizes a limited vocabulary and does not infer refunds from context. A sign can be mistaken for punctuation. Future work could add bank-specific templates, date-aware rates and optional duplicate detection.
+
