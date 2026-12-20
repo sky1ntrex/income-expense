@@ -1,0 +1,9 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount: 5.00 USD (435.00 KGS) | Note: Wi-Fi
+2. [INCOME] | Amount: 5.00 USD (435.00 KGS) | Note: refund
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 435.00 KGS
+Total Outcome: 435.00 KGS
+Net Balance: +0.00 KGS
+Skipped/Flagged Entries: 0

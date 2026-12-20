@@ -1,0 +1,10 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME] | Amount: 15000.00 KGS (15,000.00 KGS) | Note: зарплата
+2. [EXPENSE] | Amount: 150.00 KGS (150.00 KGS) | Note: кофе
+3. [EXPENSE] | Amount: 50.00 RUB (50.00 KGS) | Note: Uncategorized
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 15,000.00 KGS
+Total Outcome: 200.00 KGS
+Net Balance: +14,800.00 KGS
+Skipped/Flagged Entries: 0

@@ -1,0 +1,9 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME] | Amount: 20.00 USD (1,740.00 KGS) | Note: Bonus 2026
+2. [EXPENSE] | Amount: 200.00 KGS (200.00 KGS) | Note: bus
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 1,740.00 KGS
+Total Outcome: 200.00 KGS
+Net Balance: +1,540.00 KGS
+Skipped/Flagged Entries: 0

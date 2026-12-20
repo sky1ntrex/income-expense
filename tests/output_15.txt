@@ -1,0 +1,10 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME] | Amount: 0.00 USD (0.00 KGS) | Note: Uncategorized
+2. [EXPENSE] | Amount: 0.01 USD (0.87 KGS) | Note: Uncategorized
+3. [INCOME] | Amount: 0.01 EUR (0.95 KGS) | Note: Uncategorized
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 0.95 KGS
+Total Outcome: 0.87 KGS
+Net Balance: +0.08 KGS
+Skipped/Flagged Entries: 0

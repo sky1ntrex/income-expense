@@ -1,0 +1,3 @@
+#template: [NOTE] | [CURRENCY] | [AMOUNT] | [TYPE]
+Room 12 | EUR | 3 | spent
++100сом

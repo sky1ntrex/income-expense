@@ -1,0 +1,9 @@
+=== PARSED TRANSACTIONS ===
+1. [UNKNOWN] | Amount: 50.00 USD (4,350.00 KGS) | Note: food [Warning: Conflicting type]
+2. [UNKNOWN] | Amount: 20.00 EUR (1,900.00 KGS) | Note: Salary [Warning: Conflicting type]
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 0.00 KGS
+Total Outcome: 0.00 KGS
+Net Balance: +0.00 KGS
+Skipped/Flagged Entries: 2

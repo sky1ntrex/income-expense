@@ -1,0 +1,33 @@
+00:00 Reading a transaction file
+00:38 Running the sample
+01:14 File handling
+01:53 Reading records
+02:29 Rates and aliases
+03:07 Finding the amount
+03:43 Choosing a direction
+04:21 Keeping the note
+05:01 Free text
+05:42 Building a template
+06:18 Matching a template
+06:53 Converting to som
+07:31 Warnings
+08:08 Formatting a row
+08:42 Adding the totals
+09:19 Creating the report
+09:54 Changing word order
+10:27 A missing description
+11:05 Money without direction
+11:38 No currency
+12:13 Damaged amounts
+12:46 Four currencies
+13:21 Decimal conventions
+13:58 Conflicting evidence
+14:34 An empty file
+15:11 A custom header
+15:45 A second field order
+16:19 Local words
+16:56 Ambiguous records
+17:31 Very small amounts
+18:04 A balanced report
+18:39 Checking all reports
+19:17 Results and limits

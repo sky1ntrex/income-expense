@@ -1,0 +1,3 @@
+#template: [TYPE] [AMOUNT] [CURRENCY] - [NOTE]
+Income 20 USD - Bonus 2026
+Expense 200 KGS - bus
