@@ -1,6 +1,8 @@
 ﻿# Income and Expense
 
-**[View in Google Drive](https://drive.google.com/drive/folders/1D5AKfwNztN2HL_PvlT4d8qs3b8Tdefu4)** · [Presentation](https://drive.google.com/file/d/1sq-ynCrdewnBYvW2_K-YYBg-ivEQTBtV/view) · [20-minute walkthrough](https://drive.google.com/file/d/1zJsrXrWvfWT1UyeNxlJ9NKRjrhD2OC8U/view) · [31-second terminal demo](https://drive.google.com/file/d/1fHoIWYI4DNyHu4v0eaxXcUCVdlbnfs8T/view)
+**[Watch Presentation (1:34)](https://drive.google.com/file/d/1klJ8toxaOmJBeQBTMcTRxeM6NlZsAcwA/view)** · **[Download PowerPoint (.pptx)](https://github.com/sky1ntrex/income-expense/raw/refs/heads/main/docs/Python_Presentation.pptx)**
+
+[Google Drive folder](https://drive.google.com/drive/folders/1D5AKfwNztN2HL_PvlT4d8qs3b8Tdefu4) · [20-minute walkthrough](https://drive.google.com/file/d/1zJsrXrWvfWT1UyeNxlJ9NKRjrhD2OC8U/view) · [31-second terminal demo](https://drive.google.com/file/d/1fHoIWYI4DNyHu4v0eaxXcUCVdlbnfs8T/view)
 
 Screenshots: [Input](https://drive.google.com/file/d/1Md-xMNTIIsvIJo2ywdQnvynXgN45L-11/view) · [Template](https://drive.google.com/file/d/1jw-jvsFmI75N0X5eGQ7w8z1MG4IUcB0t/view) · [Report](https://drive.google.com/file/d/1i9Mci1Nkaz4SJFHIW3mIDAFXFtRsw1nP/view) · [Test results](https://drive.google.com/file/d/1UfmpOcL37WU-roa7QqisY5B4R1W3FYQY/view)
 
