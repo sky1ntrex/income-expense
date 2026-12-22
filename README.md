@@ -1,6 +1,10 @@
 ﻿# Income and Expense
 
-[Presentation](docs/Python_Presentation.pptx) · [20-minute walkthrough](docs/walkthrough.mp4) · [Terminal recording](docs/live.mp4)
+**[View in Google Drive](https://drive.google.com/drive/folders/1D5AKfwNztN2HL_PvlT4d8qs3b8Tdefu4)** · [Presentation](https://drive.google.com/file/d/1sq-ynCrdewnBYvW2_K-YYBg-ivEQTBtV/view) · [20-minute walkthrough](https://drive.google.com/file/d/1zJsrXrWvfWT1UyeNxlJ9NKRjrhD2OC8U/view) · [31-second terminal demo](https://drive.google.com/file/d/1fHoIWYI4DNyHu4v0eaxXcUCVdlbnfs8T/view)
+
+Screenshots: [Input](https://drive.google.com/file/d/1Md-xMNTIIsvIJo2ywdQnvynXgN45L-11/view) · [Template](https://drive.google.com/file/d/1jw-jvsFmI75N0X5eGQ7w8z1MG4IUcB0t/view) · [Report](https://drive.google.com/file/d/1i9Mci1Nkaz4SJFHIW3mIDAFXFtRsw1nP/view) · [Test results](https://drive.google.com/file/d/1UfmpOcL37WU-roa7QqisY5B4R1W3FYQY/view)
+
+Original files on GitHub: [Presentation](docs/Python_Presentation.pptx) · [20-minute walkthrough](docs/walkthrough.mp4) · [Terminal recording](docs/live.mp4)
 
 This Python project turns short notes, receipts and payment messages into a report in Kyrgyz som. It keeps uncertain records visible and leaves them out of the balance. The walkthrough uses AI-generated Russian narration and recorded program output. The short demo replays the actual terminal session at its original pace.
 
@@ -20,7 +24,7 @@ The first command reads input.txt and replaces output.txt. The second runs all s
 
 The seven sample messages yield 158,000.00 KGS in income and 6,391.50 KGS in expenses. Subtracting expenses gives +151,608.50 KGS. Transfer 100 lacks a currency and direction, so it counts as one flagged entry.
 
-![Sample report](docs/report.png)
+[![Sample report](docs/report.png)](https://drive.google.com/file/d/1i9Mci1Nkaz4SJFHIW3mIDAFXFtRsw1nP/view)
 
 ## Design and algorithms
 
@@ -50,7 +54,7 @@ The second template keeps 12 in the note and treats 3 as the price. A malformed 
 
 Cases 01–05 check the supplied example, word order and missing fields. Cases 06–10 cover damaged amounts, symbols, decimal conventions, conflicting directions and empty input. Cases 11–16 check templates, Cyrillic text, ambiguous records, small amounts and a balanced report.
 
-![Test runner](docs/tests.png)
+[![Test runner](docs/tests.png)](https://drive.google.com/file/d/1UfmpOcL37WU-roa7QqisY5B4R1W3FYQY/view)
 
 ## Limits and improvements
 
